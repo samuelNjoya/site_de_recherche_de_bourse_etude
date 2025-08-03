@@ -1,0 +1,834 @@
+
+  @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,300;0,400;1,500&family=Roboto:ital,wght@0,300;1,300&display=swap');
+
+
+      /*******----------------------------------------------*****/
+       /*******----------------------------------------------*****/
+  /*******-------voici la feuille de style du projet-------------*****/
+      /**----NB: c'est n'est qu'une partie du css une autre partie a été -------**/
+        /**----éditer avec les classe bootstrap -------**/
+      /*******----------------------------------------------*****/
+      /*******----------------------------------------------*****/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: verdana;
+
+}
+
+.lien{
+  text-decoration: none;
+}
+
+body{
+    font-family: 'Montserrat', sans-serif;
+    font-family: 'Roboto', sans-serif;
+   font-family: verdana;
+}
+
+
+/** -----------declaration des  variables de couleur----------**/
+:root{
+    --vert-color:#6b8e23;
+    --vert-claire:#e4f1e4ee;
+    --bleu-fonce:#001e37;
+    --bleu-claire:#4682b4;
+    --white-blanc:#fff;
+}
+
+ /*** --------------------------------------**
+  **-----------------page---------------**
+   **---------------index---------------**
+  ** -------------------------------------- **/
+
+
+/**------- header ----**/
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    z-index: 100;
+   box-shadow: 0 5px 10px black;
+    height: 160px;
+    background-color: #001e37;
+   /* margin-bottom: 180px;*/
+}
+
+.nav-item  .nav-link{
+  font-size: 20px;
+ transition: 0.5s ease;
+}
+
+.nav-item .nav-link:hover{
+  color: var(--vert-color);
+ background-color: var(--vert-claire);
+border-bottom: 2px groove var(--vert-color);
+}
+.nav-item .nav-link.active{
+  color: var(--vert-color);
+  border-bottom: 2px groove var(--vert-color);
+ }
+
+.dropdown-item{
+  color: #6b8e23;
+  background-color: wheat;
+}
+
+.Flash-info{
+display: flex;
+}
+
+.Flash-info .bg-vert{
+background-color: var(--vert-color);
+width: 200px;
+padding: 10px;
+color: white;
+font-weight: 600;
+}
+
+.Flash-info .cote-defilement-text{
+ /*width: calc('100% - 200px');*/
+ width: 100%;
+padding: 10px 35px 10px 0;
+  color: var(--bleu-fonce);
+  background-color: #fff;
+  font-weight: 600;
+  }
+
+  /**------nav-bar-------**/
+.vide{
+  width: 100%;
+  height: 160px;
+  background-color:#fff;
+}
+
+/***--------style du bouton general de la page et logo------**/
+
+.btn-model{
+  font-weight: bold;
+    outline: none;
+    background-color: var(--vert-color);
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    transition: 0.5s;
+}
+.btn-model:hover{
+  background-color: var(--bleu-claire);
+  color: var(--vert-color);
+  color: rgba(0, 0, 0, 0.931);
+}
+
+.btn-model-connecter{
+  font-weight: bold;
+  outline: none;
+  background-color: var(--bleu-claire);
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  transition: 0.5s;
+}
+
+.btn-model-connecter:hover{
+  background-color: var(--vert-color);
+  color: rgba(0, 0, 0, 0.931);
+}
+
+.logo-img{
+  width: 70px;
+  height: 70px;
+  box-shadow: 0 0 10px black;
+ border: 4px solid var(--bleu-claire);
+}
+
+.lien-inscription{
+text-decoration: none;
+color: #fff;
+}
+
+.lien-inscription:hover{
+  color: #1e1e1e;
+  }
+
+
+/**_____modal de connextion___________**/
+.modal{
+    z-index: 100;
+}
+
+
+/**------- carousel ----**/
+.containt_carousel{
+    height: 100vh;
+    width: 100%;
+    background-color:var(--vert-claire);
+
+ }
+
+ .carousel-caption{
+   /* background-color: var(--bleu-claire);*/
+    color: var(--white-blanc);
+ }
+
+.carousel-caption h5{
+ font-size: 30px;
+ font-weight: bold;
+   color: var(--white-blanc);
+}
+
+.carousel-caption p{
+    font-size: 25px;
+    color: var(--white-blanc);
+   }
+
+
+ .carousel-item{
+   /* position: relative;*/
+    height: 100vh;
+    width: 100%;
+ }
+ .carousel-item img{
+   /* position: absolute;*/
+    height: 100%;
+    width: 100%;
+ }
+
+ /*.text-in-carousel{
+  font-size: 35px;
+  font-weight: bold;
+  color: #4682b4;
+  background-color: #001e37;
+ }*/
+
+.font-bleu-content{
+  width: 100%;
+  height: 70vh;
+  background-color: var(--bleu-fonce);
+  position: relative;
+}
+
+.font-bleu-content .content-pays-destination{
+  position: absolute;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 20px;
+  background-color: #eee;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  padding: 20px;
+}
+
+.font-bleu-content .content-pays-destination .pays{
+width: 250px;
+height: 200px;
+margin: 15px;
+}
+
+.font-bleu-content .content-pays-destination .pays img{
+  width: 100%;
+  height: 100%;
+  padding: 15px;
+  transition: 0.5s;
+  }
+
+ .font-bleu-content .content-pays-destination .pays img:hover{
+    transform: translateX(-15px);
+}
+
+ /*** --------------------------------------**
+  **-----------------page---------------**
+   **---------nos partenaires---------------**
+  ** -------------------------------------- **/
+
+ #font-partenaires{
+  width: 100%;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: url("../../ASSETS/img_projet/font2.png");
+  background-position:bottom center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+
+/**---ceci est aussi uttilisé presque dans toutes les pages---**/
+.container > h1{
+  font-size: 50px;
+color: #fff;
+font-weight: bold;
+display: inline-block;
+border-bottom: 8px solid var(--vert-color);
+padding-bottom: 15px;
+margin-bottom: 30px;
+}
+
+.container >p{
+  font-size: 20px;
+color: #bbb;
+
+}
+
+.barre-noire{
+  width: 100%;
+  background-color: #1e1e1e;
+  height: 2px;
+}
+ /*** ------------ end nos partenaires-------------------------**/
+
+
+ /*** --------------------------------------**
+  **-----------------page---------------**
+   **---------------contact---------------**
+  ** -------------------------------------- **/
+
+  #contact{
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: url("../../ASSETS/img_projet/img11.png");
+    background-position:top center;
+    background-size: cover;
+    background-attachment: fixed;
+  }
+
+.img-contact{
+  height: 600px;
+}
+
+
+/****-------barniere avant footer----------****/
+.barniere-avant-footer{
+  height: 50vh;
+  background-color: var(--bleu-fonce);
+  text-align: center;
+}
+
+
+/**----cette barre verte est appliquée sur toute les pages du projet--------**/
+.barre-verte{
+  width: 400px;
+  height: 7px;
+  justify-content: center;
+  background-color: var(--vert-color);
+  margin: 0 auto;
+}
+
+
+
+ /*** --------------------------------------**
+  **-----------------page---------------**
+   **---------------bourseetude---------------**
+  ** -----------comment obtenir une bourse d'etude--------
+   -------------------------------------- **/
+
+
+   /** NB: ce style a été dupliquer dans les autres page
+                 en modifiant juste le contenu
+                                                       **/
+  .baniere-comment-obtenir-bourse{
+    height: 70vh;
+    background-color: var(--bleu-fonce);
+    padding-top: 140px;
+    padding-left: 70px;
+    width: 100%;
+    /* display: flex;
+     flex-flow: column;*/
+  }
+
+  .partie-content{
+   /* position: relative;*/
+  }
+  .partie-fixe{
+   background-color: var(--vert-claire);
+    width: 100%;
+   /* height: 100vh;
+    position: relative;*/
+
+
+  }
+
+  .tout-les-liens p{
+    font-size: 22px;
+    padding: 10px;
+
+  }
+
+  .tout-les-liens p:hover{
+   /* background-color: #d3d3d3;*/
+    background-color: #f0f8ff;
+  }
+
+
+  .barre-verte-bourse{
+    width: 400px;
+    height: 7px;
+      background-color: var(--vert-color);
+    }
+
+.text-content{
+line-height: 35px;
+max-width: 850px;
+margin-left: 70px;
+/*flex-basis: 30%;*/
+}
+
+.img-parti{
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+.info-image{
+  position: absolute;
+  font-weight: bold;
+ width: 680px;
+  padding: 15px;
+  background-color: #ffffffc5;
+  color: var(--bleu-claire);
+ /* top: 50%;
+    transform: translate(-50px,-50px);
+  left: 50%;
+  */
+}
+
+.info-image h2{
+  font-weight: bold;
+}
+
+  .information-bourse p{
+      color: #1e1e1e;
+   }
+
+.information-bourse ol li{
+  font-weight: bold;
+  font-size: 35px;
+  color: var(--bleu-fonce);
+}
+
+.information-bourse ol ul li{
+  font-size: 15px;
+}
+
+.information-bourse ol p{
+  color: #1e1e1e;
+}
+
+.information-bourse ol b{
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--vert-color);
+}
+
+.petite-barre-noire{
+height: 4px;
+background-color: #1e1e1e;
+width: 100%;
+}
+
+.partarger-article  span{
+ font-weight: 700;
+ margin-right: 70px;
+}
+
+.partarger-article img{
+  filter: grayscale(1);
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.partarger-article img:hover{
+  filter: grayscale(0);
+
+  transform: scale(1.2);
+  color: var(--vert-color);
+}
+
+/***------Vous aimeriez aussi :-------***/
+.global-content{
+
+
+}
+.content{
+  /*width: 370px;*/
+ margin: 20px;
+  box-shadow: 0 0 6px black;
+  background-color: var(--vert-claire);
+  padding: 20px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+ /* min-height: 500px;*/
+  height: auto;
+}
+
+.content:hover{
+  box-shadow: 0 0 15px black;
+}
+
+
+.content:hover .content-img img{
+ /* transform: scale(-1.2);*/
+}
+
+.content .content-img{
+ position: relative;
+ width: 100%;
+ height: 200px;
+}
+
+.content .content-img img{
+   height: 100%;
+  width: 100%;
+  transition: 0.5s;
+ }
+
+ .content .content-img .date{
+ position: absolute;
+ background-color: var(--vert-color);
+ color: #fff;
+ bottom: -15px;
+ right: 10px;
+ padding: 10px;
+}
+
+.content .content-img .document-fourni{
+  position: absolute;
+  background-color: #ffffffc4;
+  padding: 10px;
+  color: var(--vert-color);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  font-weight: bold;
+  width: 250px;
+ }
+
+ .content .content-text{
+  width: 100%;
+ }
+
+ .content .content-text p{
+ color: #1e1e1e;
+ font-weight: bold;
+ }
+
+ .content .content-text p:hover{
+color: var(--vert-color);
+
+ }
+
+ .content .content-text .name-time span{
+  color: var(--bleu-fonce);
+
+  }
+
+  .content .content-text .name-time i{
+    color: var(--vert-color);
+    }
+
+ .content .content-text .lire-plus a{
+      text-decoration: none;
+      display: inline-block;
+      padding-bottom: 7px;
+      color: var(--bleu-fonce);
+      border-bottom: 3px solid var(--bleu-fonce);
+      transition: 0.5s;
+}
+
+.content .content-text .lire-plus a:hover{
+  border-bottom: 3px solid var(--vert-color);
+  color: var(--vert-color);
+}
+
+
+ /*** --------------------------------------**
+  **-----------------page---------------**
+   **---------------blog---------------**
+  ** -------------------------------------- **/
+
+  #blog{
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: url("../../ASSETS/img_projet/img3.png");
+    background-position:top center;
+    background-size: cover;
+    background-attachment: fixed;
+  }
+
+  /**********-------end--blog----------*********/
+
+   /*** --------------------------------------**
+  **-----------------page---------------**
+   **---------------a propos de nous---------------**
+  ** -------------------------------------- **/
+
+  #propos_nous{
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: url("../../ASSETS/img_projet/img4.png");
+    background-position:top center;
+    background-size: cover;
+    background-attachment: fixed;
+  }
+
+ .content-commentaire{
+   background-color: #ecf4f9b8;
+ }
+
+ .nbr-commentaire{
+   color: var(--bleu-fonce);
+   text-decoration: underline;
+   margin: 30px;
+   padding: 20px;
+ }
+
+  .commentaire{
+    border: 2px solid rgb(99, 99, 120);
+    font-size: 20px;
+    box-shadow: 3px 3px 10px rgb(99, 99, 120);
+    border-radius: 9px;
+ }
+
+ .reponse-date{
+  display: flex;
+  justify-content: space-between;
+ }
+
+ .icon-resp{
+    width: 25px;
+    height: 25px;
+ }
+  /**********-------end a propos de nous----------*********/
+
+/**********start footer************/
+.footer{
+  background-color: #1e1e1e;
+  width: 100%;
+font-family: verdana;
+ /* display: block;
+  flex-direction: column;*/
+}
+.footer .aside{
+display: flex;
+justify-content: space-between;
+line-height: 15px;
+}
+
+.footer .aside .aside1 h2{
+  font-weight: bold;
+  color: var(--vert-color);
+  }
+  .footer .aside .aside1 p{
+    cursor: pointer;
+    color:#f4f4f4dd;
+    transition: .5s;
+    }
+
+.footer .aside .aside1 p:hover{
+     color: var(--bleu-claire);
+}
+
+
+/**********End footer************/
+
+
+/**____________Start toutes les bourse d'etude_______________**/
+/**_________________________________________________________**/
+
+.filtre-recherche{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+}
+
+.filtre-recherche .filter form{
+    display: flex;
+    /* justify-content: space-between; */
+}
+
+.filtre-recherche .filter form label{
+   font-weight: 600;
+    /* justify-content: space-between; */
+}
+
+
+.btn-recherche-bourse{
+border: none;
+outline: none;
+padding: 10px;
+/*border-radius: 0px 30px 30px 0px;*/
+background-color: #4682b4;
+}
+
+
+.categorie_toutes_bourses{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 35px;
+    background-color: #6b8e23;
+}
+.categorie_toutes_bourses a{
+   font-weight: 500;
+   text-decoration: none;
+   color:black;
+   font-size: 17px;
+   padding: 10px;
+   display: inline-block;
+   border-left: 2px solid black;
+   height: 100%;
+   transition: all 0.5s;
+}
+.categorie_toutes_bourses a:hover{
+   background-color: #4682b4;
+   color:black;
+
+ }
+
+/**____________End toutes les bourse d'etude_______________**/
+
+ /*** --------------------------------------**
+   **---------------bourseetude---------------**
+  ** -----------les media query responsive--------
+   -------------------------------------- **/
+
+
+
+/****---------------------------------------****/
+/****-----responsive pour les smarphones-----****/
+/****---------------------------------------****/
+
+
+   @media screen and (max-width:767px) {
+    /**------page index-------**/
+    .font-bleu-content{
+     margin-top: 90px;
+     background-color: #fff;
+    margin-bottom: 140px;
+    }
+    .font-bleu-content .content-pays-destination{
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr 1fr;
+
+    }
+
+    /**------page bourseetude-------**/
+
+
+.info-image{
+  position: absolute;
+  font-weight: bold;
+    font-size: 10px;
+    width: 300px;
+    padding: 10px;
+
+}
+
+.info-image h2{
+  font-weight: bold;
+  font-size: 20px;
+}
+
+/**-----page contact et commentaire--------**/
+.img-contact{
+  display: none;/*disparution des images dans contact et inscription*/
+}
+
+ /**---footer-------**/
+
+ .footer .aside{
+   display: none;
+   }
+
+/***______debut page toutes les bourses_______**/
+.categorie_toutes_bourses{
+   display: flex;
+   flex-direction: column;
+    background-color: #6b8e23;
+
+}
+.categorie_toutes_bourses a{
+    border-left: 0px ;
+    display: block;
+    /*display: inline-block;*/
+   /* background-color: #001e37;*/
+   border-bottom: 2px solid black;
+}
+
+  /***______fin page toutes les bourses_______**/
+}
+
+
+
+
+
+
+/****---------------------------------------****/
+/****-----responsive pour les tablettes-----****/
+/****---------------------------------------****/
+   @media screen and (min-width:768px) and (max-width:991px) {
+    /**------page index-------**/
+
+    /**------page bourseetude-------**/
+
+    .info-image{
+      position: absolute;
+      font-weight: bold;
+        width: 400px;
+        padding: 15px;
+
+    }
+
+    .info-image h2{
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+
+   }
+
+
+
+/****---------------------------------------****/
+/****-----responsive pour les ordinateurs-----****/
+/****---------------------------------------****/
+
+   @media screen and (min-width:992px) {
+    /**------page index-------**/
+
+    /**------page bourseetude-------**/
+    .info-image{
+      position: absolute;
+      font-weight: bold;
+        width: 500px;
+        padding: 25px;
+
+    }
+
+    .info-image h2{
+      font-weight: bold;
+      font-size: 20px;
+    }
+   }

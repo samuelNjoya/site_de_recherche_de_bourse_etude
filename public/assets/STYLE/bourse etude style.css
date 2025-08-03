@@ -1,0 +1,258 @@
+/***** cette feuille de style est appliquée au block recherche de bourse****/
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: 'Montserrat', sans-serif;
+    font-family: 'Roboto', sans-serif;
+    overflow-x: hidden;
+}
+
+
+/** -----------declaration des  variables de couleur----------**/
+:root{
+    --vert-color:#6b8e23;
+    --vert-claire:#f0fff0;
+    --bleu-fonce:#001e37;
+    --bleu-claire:#4682b4;
+    --white-blanc:#fff;
+}
+
+/**----cette barre verte est appliquée sur toute les pages du projet--------**/
+.barre-verte{
+    width: 400px;
+    height: 7px;
+    justify-content: center;
+    background-color: var(--vert-color);
+    margin: 0 auto;
+}
+
+
+#bourse{
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: url("../ASSETS/img_projet/font2.png");
+    background-position:bottom 30px center;
+    background-size: cover;
+    background-attachment: fixed;
+ }
+
+ #bourse .container h1{
+   font-size: 50px;
+   font-weight: bold;
+   color: #fff;
+   text-shadow: 0 0 10px black;
+ }
+
+ #bourse .container p{
+ font-size: 25px;
+ }
+
+ #bourse .container p #type{
+ color: var(--vert-color) ;
+ font-size: 30px;
+ font-weight: bold;
+ }
+
+/****** caroussel ****/
+.content-msg{
+    background-color: var(--vert-claire);
+}
+
+.titre-bleu{
+color: var(--bleu-fonce);
+}
+
+#carouselExampleInterval{
+    max-width: 550px;
+    height: 600px;
+    margin: 50px;
+    padding: 20px;
+
+}
+#carouselExampleInterval .carousel-inner{
+  width: 100%;
+  height: 550px ;
+}
+
+#carouselExampleInterval .carousel-inner .carousel-item{
+ width: 100%;
+ height: 100%;
+}
+
+#carouselExampleInterval .carousel-inner .carousel-item img{
+    width: 100%;
+    height: 100%;
+  }
+
+.information-bourse{
+    padding: 20px;
+    margin: 50px 0 50px 0;
+}
+
+.information-bourse p{
+   font-size: 35px;
+   color: #1e1e1e;
+}
+
+
+/***Puissance des leaureats de bourse d'etude***/
+.cover-content{
+    margin: 0 50px;
+    margin: 50px 0;
+}
+.contents{
+    position: relative;
+    box-shadow: 0 0 10px black;
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    justify-content: center;
+    transition: .5s;
+   /* width: 400px;*/
+    padding: 15px;
+    margin: 15px;
+    background-color: rgba(247, 243, 243, 0.335);
+    border-radius: 20px;
+}
+
+.contents:hover{
+   transform: translateY(-20px);
+}
+
+.contents .contents-img{
+   /* position: absolute;*/
+    border: 10px solid var(--vert-claire);
+    height: 150px;
+    width: 150px;
+    border-radius: 50px;
+}
+.contents .contents-img img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    box-shadow:  0 0 7px black;
+}
+
+.contents .contents-text >h2{
+   color: #4682b4;
+}
+
+.contents .contents-text .p{
+    background-color: var(--vert-color);
+    font-weight: bold;
+}
+
+.contents .contents-text .p i{
+   font-size: 50px;
+}
+
+/*** End Puissance des leaureats de bourse d'etude***/
+
+
+
+/*** start bourse detude complete *******/
+
+/*barre de recherche*/
+
+#partie-barre-recherche{
+    width: 100%;
+    height: 55vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background: url("../ASSETS/img_projet/font2.png");
+    background-position:bottom 30px center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.r-bourse > p{
+    font-size: 55px;
+    color: white;
+    font-weight: bold;
+    text-shadow: 0 0 10px black;
+
+}
+.recherche .input-group{
+  /*  background-color: #4682b4;*/
+    width: 500px;
+    height: 50px;
+   margin-left: 50PX;
+}
+#recherche{
+    cursor: pointer;
+    background-color: #4682b4;
+}
+
+.card .card-body .titre{
+    text-decoration: underline;
+}
+.card .card-footer{
+    color: rgba(232, 51, 51, 0.799);
+}
+/*** end bourse d'etude complete ***/
+
+
+/***________Start voir plus bourse d'etude complete ___________***/
+
+/***________End voir plus bourse d'etude complete ___________***/
+
+
+
+
+
+/********RESPONSIVE*********/
+
+/**petit ecran smarphone**/
+ @media screen and (max-width:761px){
+
+    /** bourse d'etude **/
+    #bourse{
+        height: 50vh;
+        background-position:bottom 130px center;
+     }
+
+     #bourse .container h1{
+       font-size: 40px;
+     }
+
+     #bourse .container p{
+     font-size: 20px;
+     }
+
+     #bourse .container p #type{
+     font-size: 25px;
+     }
+
+    /**bourse d'etude complet**/
+    #partie-barre-recherche{
+        background-position:bottom 150px center;
+    }
+    .r-bourse > p{
+        font-size: 35px;
+    }
+    .recherche .input-group{
+        width: 400px;
+    }
+ }
+
+ /**moyen ecran tablette**/
+
+ @media screen and (min-width:762px) and (max-width:991px) {
+
+ }
+ /**grand ecran ordinateur**/
+
+ @media screen and (min-width:992px) {
+
+ }
